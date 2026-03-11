@@ -1,0 +1,61 @@
+---
+import Layout from "@/layouts/Layout.astro";
+---
+
+<Layout title="Landing Page" description="ランディングページの説明文">
+  <main>
+    <!-- Hero Section -->
+    <section class="section-padding bg-white">
+      <div class="container-lp text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          ヘッドラインをここに
+        </h1>
+        <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+          サブテキストの説明文。ターゲットに響くメッセージを入れる。
+        </p>
+        <a
+          href="#cta"
+          class="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors"
+        >
+          CTAボタン
+        </a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding bg-gray-50">
+      <div class="container-lp">
+        <h2 class="text-3xl font-bold text-center mb-12">特徴・メリット</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          {
+            [1, 2, 3].map((i) => (
+              <div class="bg-white p-6 rounded-xl shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg mb-4" />
+                <h3 class="text-xl font-semibold mb-2">特徴 {i}</h3>
+                <p class="text-gray-600">
+                  ここに特徴の説明文を入れます。具体的なベネフィットを伝えましょう。
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="section-padding bg-blue-600 text-white">
+      <div class="container-lp text-center">
+        <h2 class="text-3xl font-bold mb-4">今すぐ始めましょう</h2>
+        <p class="text-blue-100 mb-8 max-w-xl mx-auto">
+          アクションを促すメッセージをここに入れます。
+        </p>
+        <a
+          href="#"
+          class="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-50 transition-colors"
+        >
+          お問い合わせ
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>

@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* ============================================
+   Base styles - LP制作用のベーススタイル
+   ============================================ */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-gray-800 antialiased;
+  }
+
+  img {
+    @apply max-w-full h-auto;
+  }
+}
+
+/* ============================================
+   Custom utilities - LP制作でよく使うユーティリティ
+   ============================================ */
+
+@utility section-padding {
+  padding-block: 5rem;
+
+  @media (width < 768px) {
+    padding-block: 3rem;
+  }
+}
+
+@utility container-lp {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
