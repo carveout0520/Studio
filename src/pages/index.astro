@@ -16,6 +16,7 @@ import Layout from "@/layouts/Layout.astro";
         <a
           href="#cta"
           class="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors"
+          onclick="fbq('track', 'Lead', {content_name: 'hero_cta'});"
         >
           CTAボタン
         </a>
@@ -52,6 +53,7 @@ import Layout from "@/layouts/Layout.astro";
         <a
           href="#"
           class="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-50 transition-colors"
+          onclick="fbq('track', 'Contact', {content_name: 'cta_section'});"
         >
           お問い合わせ
         </a>
