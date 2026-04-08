@@ -2,60 +2,1015 @@
 import Layout from "@/layouts/Layout.astro";
 ---
 
-<Layout title="Landing Page" description="ランディングページの説明文">
-  <main>
-    <!-- Hero Section -->
-    <section class="section-padding bg-white">
-      <div class="container-lp text-center">
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">
-          ヘッドラインをここに
-        </h1>
-        <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-          サブテキストの説明文。ターゲットに響くメッセージを入れる。
-        </p>
-        <a
-          href="#cta"
-          class="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors"
-        >
-          CTAボタン
-        </a>
-      </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="section-padding bg-gray-50">
-      <div class="container-lp">
-        <h2 class="text-3xl font-bold text-center mb-12">特徴・メリット</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-          {
-            [1, 2, 3].map((i) => (
-              <div class="bg-white p-6 rounded-xl shadow-sm">
-                <div class="w-12 h-12 bg-blue-100 rounded-lg mb-4" />
-                <h3 class="text-xl font-semibold mb-2">特徴 {i}</h3>
-                <p class="text-gray-600">
-                  ここに特徴の説明文を入れます。具体的なベネフィットを伝えましょう。
-                </p>
-              </div>
-            ))
-          }
+<Layout
+  title="着物ランウェイオーディション｜京都コレクション出演への第一歩"
+  description="着物ランウェイオーディション公式LP。京都コレクション出演のチャンスを掴もう。未経験OK・参加無料。あなたの美しさを着物で表現しませんか？"
+>
+  <main class="lp-wrapper">
+    <!-- ========== Hero Section ========== -->
+    <section class="hero-section">
+      <div class="hero-ornament-frame">
+        <div class="hero-inner">
+          <div class="hero-image-area">
+            <div class="hero-image-placeholder">
+              <span>HERO IMAGE</span>
+            </div>
+          </div>
+          <h1 class="hero-title">
+            <span>着物ランウェイ</span>
+            <span>オーディション</span>
+          </h1>
+          <p class="hero-subtitle">
+            プロフェッショナル着物ランウェイ出演への第一歩<br />
+            ファッションショー「京都コレクション」への出演チャンス
+          </p>
+          <a href="#apply" class="cta-button">
+            まずは無料でお応募する
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- CTA Section -->
-    <section id="cta" class="section-padding bg-blue-600 text-white">
-      <div class="container-lp text-center">
-        <h2 class="text-3xl font-bold mb-4">今すぐ始めましょう</h2>
-        <p class="text-blue-100 mb-8 max-w-xl mx-auto">
-          アクションを促すメッセージをここに入れます。
-        </p>
-        <a
-          href="#"
-          class="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-50 transition-colors"
-        >
-          お問い合わせ
+    <!-- ========== Second CTA Section ========== -->
+    <section class="second-cta-section">
+      <div class="second-cta-frame">
+        <h2 class="second-cta-title">
+          <span>着物ランウェイ</span>
+          <span>オーディション</span>
+        </h2>
+        <a href="#apply" class="cta-button">
+          まずは無料でお応募する
         </a>
       </div>
     </section>
+
+    <!-- ========== 入賞者実績 Section ========== -->
+    <section class="winners-section">
+      <div class="section-header">
+        <h2>入賞者実績</h2>
+      </div>
+      <div class="winners-content">
+        <div class="winner-card">
+          <div class="winner-image-placeholder">
+            <span>入賞者写真</span>
+          </div>
+          <div class="winner-info">
+            <p class="winner-name">受賞者名 A 様</p>
+            <p class="winner-desc">
+              京都コレクション2024にて着物ランウェイ部門グランプリを受賞。現在はモデルとして活躍中。
+            </p>
+          </div>
+        </div>
+        <div class="winner-card">
+          <div class="winner-image-placeholder">
+            <span>入賞者写真</span>
+          </div>
+          <div class="winner-info">
+            <p class="winner-name">受賞者名 B 様</p>
+            <p class="winner-desc">
+              未経験から挑戦し、準グランプリを獲得。着物の魅力に目覚め、着付け講師としても活動中。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Story / Motivation Section ========== -->
+    <section class="story-section">
+      <div class="story-decoration">✦</div>
+      <div class="story-content">
+        <p class="story-lead">
+          モデルの世界に<br />憧れている—
+        </p>
+
+        <div class="story-decoration-small">❋</div>
+
+        <p class="story-text">
+          テレビや雑誌で見る<br />
+          華やかなランウェイの世界。<br />
+          美しい着物を纏い、<br />
+          堂々と歩くモデルたち。
+        </p>
+
+        <p class="story-text">
+          「私もあの舞台に<br />
+          立ってみたい…」
+        </p>
+
+        <div class="story-decoration-small">❋</div>
+
+        <p class="story-text">
+          そう思いながらも、<br />
+          日々の忙しさに追われ、<br />
+          夢を後回しにしていませんか？
+        </p>
+
+        <p class="story-highlight">
+          それでも、ふとした瞬間に<br />
+          思うことはありませんか？
+        </p>
+
+        <div class="story-decoration-small">❋</div>
+
+        <p class="story-text">
+          「今の自分を変えたい」<br />
+          「新しい自分に出会いたい」<br />
+          「一生に一度の<br />
+          特別な体験がしたい」
+        </p>
+
+        <p class="story-text">
+          そんなあなたのための<br />
+          オーディションです。
+        </p>
+      </div>
+      <div class="story-decoration">✦</div>
+    </section>
+
+    <!-- ========== 京都コレクション Section ========== -->
+    <section class="kyoto-section">
+      <div class="kyoto-inner">
+        <div class="kyoto-badge">
+          <p class="kyoto-badge-sub">着物ランウェイオーディション</p>
+          <p class="kyoto-badge-x">×</p>
+          <p class="kyoto-badge-main">京都コレクション</p>
+        </div>
+        <div class="kyoto-logo-area">
+          <p class="kyoto-en">KYOTO<br />COLLECTION</p>
+        </div>
+        <div class="kyoto-image-placeholder">
+          <span>京都コレクション イベント写真</span>
+        </div>
+        <p class="kyoto-desc">
+          京都コレクションは、日本文化と現代ファッションが融合する<br />
+          国内最大級の着物ファッションイベントです。<br />
+          オーディション入賞者には、このステージでの<br />
+          ランウェイ出演権が与えられます。
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== オーディションの流れ Section ========== -->
+    <section class="flow-section">
+      <div class="section-header">
+        <h2>オーディションの流れ</h2>
+      </div>
+      <div class="flow-content">
+        <div class="flow-step">
+          <div class="flow-step-number">1</div>
+          <div class="flow-step-body">
+            <h3>エントリー</h3>
+            <p>
+              公式サイトからお申し込み。お名前・ご連絡先・簡単なプロフィールをご記入ください。参加費は無料です。
+            </p>
+          </div>
+        </div>
+        <div class="flow-step-arrow">▼</div>
+        <div class="flow-step">
+          <div class="flow-step-number">2</div>
+          <div class="flow-step-body">
+            <h3>書類選考</h3>
+            <p>
+              ご応募いただいた内容をもとに、スタッフが丁寧に選考いたします。結果はメールにてお知らせします。
+            </p>
+          </div>
+        </div>
+        <div class="flow-step-arrow">▼</div>
+        <div class="flow-step">
+          <div class="flow-step-number">3</div>
+          <div class="flow-step-body">
+            <h3>オーディション当日</h3>
+            <p>
+              着物の着付け・ウォーキングレッスンを受けた後、審査員の前でランウェイを歩いていただきます。
+            </p>
+          </div>
+        </div>
+        <div class="flow-step-arrow">▼</div>
+        <div class="flow-step">
+          <div class="flow-step-number">4</div>
+          <div class="flow-step-body">
+            <h3>結果発表・本番出演</h3>
+            <p>
+              入賞者は京都コレクションの本番ステージにて着物ランウェイに出演いただけます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 応募条件 Section ========== -->
+    <section class="conditions-section">
+      <div class="section-header">
+        <h2>応募条件</h2>
+      </div>
+      <div class="conditions-content">
+        <ul>
+          <li>
+            <span class="condition-icon">●</span>
+            <span>18歳以上の女性（国籍不問）</span>
+          </li>
+          <li>
+            <span class="condition-icon">●</span>
+            <span>モデル経験は不問（未経験者歓迎）</span>
+          </li>
+          <li>
+            <span class="condition-icon">●</span>
+            <span>オーディション当日に会場へお越しいただける方</span>
+          </li>
+          <li>
+            <span class="condition-icon">●</span>
+            <span>着物・和文化に興味がある方</span>
+          </li>
+          <li>
+            <span class="condition-icon">●</span>
+            <span>入賞後、京都コレクション本番に出演可能な方</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== よくある質問 Section ========== -->
+    <section class="faq-section">
+      <div class="section-header">
+        <h2>よくある質問</h2>
+      </div>
+      <div class="faq-content">
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>未経験でも応募できますか？</span>
+          </summary>
+          <p>
+            はい、もちろんです。参加者の多くがモデル未経験の方です。着付けやウォーキングのレッスンも当日行いますので、安心してご参加ください。
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>参加費用はかかりますか？</span>
+          </summary>
+          <p>
+            オーディションへの参加費は無料です。着物や小物もこちらでご用意いたしますので、手ぶらでお越しいただけます。
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>年齢制限はありますか？</span>
+          </summary>
+          <p>
+            18歳以上の女性であればどなたでもご応募いただけます。年齢の上限は設けておりません。
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>着物は自分で用意する必要がありますか？</span>
+          </summary>
+          <p>
+            いいえ、着物・帯・小物類はすべてこちらでご用意いたします。当日は動きやすい服装でお越しください。
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>審査基準は何ですか？</span>
+          </summary>
+          <p>
+            ウォーキングの美しさ、着物を纏った際の立ち居振る舞い、表現力、意欲などを総合的に審査いたします。身長やスタイルだけではありません。
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span class="faq-icon">Q</span>
+            <span>地方からの参加は可能ですか？</span>
+          </summary>
+          <p>
+            はい、全国どこからでもご応募いただけます。オーディション会場は京都市内を予定しております。
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ========== Final CTA Section ========== -->
+    <section class="final-cta-section">
+      <div class="final-cta-inner">
+        <h2 class="final-cta-title">
+          <span>着物ランウェイ</span>
+          <span>オーディション</span>
+        </h2>
+        <div class="final-cta-image-placeholder">
+          <span>着物モデル写真</span>
+        </div>
+        <p class="final-cta-quote">
+          今のまま、<br />
+          夢を夢のまま<br />
+          終わらせて<br />
+          いいのですか—
+        </p>
+        <a href="#apply" class="cta-button">
+          まずは無料でお応募する
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== Bottom CTA Section ========== -->
+    <section id="apply" class="bottom-section">
+      <div class="bottom-inner">
+        <h2 class="bottom-title">
+          <span>着物ランウェイ</span>
+          <span>オーディション</span>
+        </h2>
+        <p class="bottom-message">
+          まずはお気軽に。<br />今年を変える一歩を。
+        </p>
+        <a href="#apply" class="cta-button cta-button--large">
+          まずは無料でお応募する
+        </a>
+        <p class="bottom-note">
+          ※ご応募いただいた個人情報は、本オーディションの運営目的のみに使用いたします。
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="lp-footer">
+      <p>&copy; 2026 着物ランウェイオーディション実行委員会</p>
+    </footer>
   </main>
 </Layout>
+
+<style>
+  /* ============================================
+     LP Wrapper
+     ============================================ */
+  .lp-wrapper {
+    max-width: 640px;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: var(--color-lp-cream);
+  }
+
+  /* ============================================
+     CTA Button (shared)
+     ============================================ */
+  .cta-button {
+    display: inline-block;
+    background-color: var(--color-lp-green-mid);
+    color: #fff;
+    font-family: var(--font-family-mincho);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 1rem 2.5rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    text-align: center;
+    letter-spacing: 0.05em;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .cta-button:hover {
+    background-color: var(--color-lp-green-light);
+    transform: translateY(-2px);
+  }
+
+  .cta-button--large {
+    font-size: 1.15rem;
+    padding: 1.15rem 3rem;
+  }
+
+  /* ============================================
+     Hero Section
+     ============================================ */
+  .hero-section {
+    background-color: var(--color-lp-green-dark);
+    padding: 1.5rem;
+  }
+
+  .hero-ornament-frame {
+    border: 2px solid var(--color-lp-gold);
+    padding: 2rem 1.5rem;
+    position: relative;
+  }
+
+  .hero-ornament-frame::before,
+  .hero-ornament-frame::after {
+    content: '✦';
+    position: absolute;
+    color: var(--color-lp-gold);
+    font-size: 1.2rem;
+  }
+
+  .hero-ornament-frame::before {
+    top: -0.6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-lp-green-dark);
+    padding: 0 0.75rem;
+  }
+
+  .hero-ornament-frame::after {
+    bottom: -0.6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-lp-green-dark);
+    padding: 0 0.75rem;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .hero-image-area {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hero-image-placeholder {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, var(--color-lp-green) 0%, var(--color-lp-green-dark) 100%);
+    border: 1px solid var(--color-lp-gold-light);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-lp-gold-light);
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+
+  .hero-title {
+    font-family: var(--font-family-mincho);
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.12em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-subtitle {
+    color: var(--color-lp-gold-light);
+    font-family: var(--font-family-mincho);
+    font-size: 0.85rem;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+  }
+
+  /* ============================================
+     Second CTA Section
+     ============================================ */
+  .second-cta-section {
+    background-color: var(--color-lp-cream);
+    padding: 3rem 1.5rem;
+  }
+
+  .second-cta-frame {
+    border: 2px solid var(--color-lp-green-mid);
+    border-radius: 0.5rem;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: #fff;
+  }
+
+  .second-cta-title {
+    font-family: var(--font-family-mincho);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-lp-green-dark);
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ============================================
+     Section Header (shared)
+     ============================================ */
+  .section-header {
+    background-color: var(--color-lp-green-dark);
+    padding: 1rem 1.5rem;
+    text-align: center;
+  }
+
+  .section-header h2 {
+    font-family: var(--font-family-mincho);
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+  }
+
+  /* ============================================
+     入賞者実績 Section
+     ============================================ */
+  .winners-section {
+    background-color: var(--color-lp-cream);
+  }
+
+  .winners-content {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .winner-card {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .winner-image-placeholder {
+    width: 100px;
+    min-width: 100px;
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, var(--color-lp-cream-dark) 0%, var(--color-lp-cream) 100%);
+    border: 1px solid var(--color-lp-gold);
+    border-radius: 0.375rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-lp-gold);
+    font-size: 0.7rem;
+    text-align: center;
+  }
+
+  .winner-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .winner-name {
+    font-family: var(--font-family-mincho);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-lp-green-dark);
+  }
+
+  .winner-desc {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: #555;
+  }
+
+  /* ============================================
+     Story Section
+     ============================================ */
+  .story-section {
+    background-color: var(--color-lp-cream);
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+  }
+
+  .story-decoration {
+    color: var(--color-lp-gold);
+    font-size: 1.8rem;
+    line-height: 1;
+    margin: 0.5rem 0;
+  }
+
+  .story-decoration-small {
+    color: var(--color-lp-gold-light);
+    font-size: 1rem;
+    margin: 1.5rem 0;
+    opacity: 0.7;
+  }
+
+  .story-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .story-lead {
+    font-family: var(--font-family-mincho);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-lp-green-dark);
+    line-height: 1.6;
+    margin: 1.5rem 0;
+    letter-spacing: 0.08em;
+  }
+
+  .story-text {
+    font-family: var(--font-family-mincho);
+    font-size: 0.95rem;
+    line-height: 2;
+    color: #444;
+    margin: 0.75rem 0;
+    letter-spacing: 0.04em;
+  }
+
+  .story-highlight {
+    font-family: var(--font-family-mincho);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-lp-green-dark);
+    line-height: 1.8;
+    margin: 1.5rem 0;
+    letter-spacing: 0.06em;
+  }
+
+  /* ============================================
+     京都コレクション Section
+     ============================================ */
+  .kyoto-section {
+    background-color: var(--color-lp-green-dark);
+    padding: 3rem 1.5rem;
+  }
+
+  .kyoto-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .kyoto-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .kyoto-badge-sub {
+    font-family: var(--font-family-mincho);
+    color: var(--color-lp-gold-light);
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+  }
+
+  .kyoto-badge-x {
+    color: var(--color-lp-gold);
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin: 0.25rem 0;
+  }
+
+  .kyoto-badge-main {
+    font-family: var(--font-family-mincho);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+  }
+
+  .kyoto-logo-area {
+    margin: 0.5rem 0;
+  }
+
+  .kyoto-en {
+    font-family: var(--font-family-mincho);
+    color: var(--color-lp-gold);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    line-height: 1.3;
+  }
+
+  .kyoto-image-placeholder {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(135deg, var(--color-lp-green) 0%, var(--color-lp-green-dark) 100%);
+    border: 1px solid var(--color-lp-gold-light);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-lp-gold-light);
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+
+  .kyoto-desc {
+    font-family: var(--font-family-mincho);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+    line-height: 2;
+    letter-spacing: 0.04em;
+  }
+
+  /* ============================================
+     オーディションの流れ Section
+     ============================================ */
+  .flow-section {
+    background-color: var(--color-lp-cream);
+  }
+
+  .flow-content {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flow-step {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border-left: 4px solid var(--color-lp-green-mid);
+  }
+
+  .flow-step-number {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    background-color: var(--color-lp-green-mid);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family-mincho);
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  .flow-step-body h3 {
+    font-family: var(--font-family-mincho);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--color-lp-green-dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .flow-step-body p {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: #555;
+  }
+
+  .flow-step-arrow {
+    color: var(--color-lp-green-mid);
+    text-align: center;
+    padding: 0.5rem 0;
+    font-size: 0.9rem;
+  }
+
+  /* ============================================
+     応募条件 Section
+     ============================================ */
+  .conditions-section {
+    background-color: var(--color-lp-cream);
+  }
+
+  .conditions-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .conditions-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .conditions-content li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #333;
+    background: #fff;
+    padding: 1rem 1.25rem;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  }
+
+  .condition-icon {
+    color: var(--color-lp-green-mid);
+    font-size: 0.6rem;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+  }
+
+  /* ============================================
+     よくある質問 Section
+     ============================================ */
+  .faq-section {
+    background-color: var(--color-lp-cream);
+  }
+
+  .faq-content {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .faq-item {
+    background: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+  }
+
+  .faq-item summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+    list-style: none;
+    transition: background-color 0.2s;
+  }
+
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-item summary::after {
+    content: '+';
+    margin-left: auto;
+    font-size: 1.2rem;
+    color: var(--color-lp-green-mid);
+    font-weight: 700;
+    transition: transform 0.3s;
+  }
+
+  .faq-item[open] summary::after {
+    content: '−';
+  }
+
+  .faq-item summary:hover {
+    background-color: rgba(42, 110, 74, 0.03);
+  }
+
+  .faq-icon {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    background-color: var(--color-lp-green-mid);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family-mincho);
+    font-weight: 700;
+    font-size: 0.8rem;
+  }
+
+  .faq-item p {
+    padding: 0 1.25rem 1.25rem 3.75rem;
+    font-size: 0.88rem;
+    line-height: 1.8;
+    color: #555;
+  }
+
+  /* ============================================
+     Final CTA Section
+     ============================================ */
+  .final-cta-section {
+    background-color: var(--color-lp-green-dark);
+    padding: 3rem 1.5rem;
+  }
+
+  .final-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .final-cta-title {
+    font-family: var(--font-family-mincho);
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .final-cta-image-placeholder {
+    width: 200px;
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, var(--color-lp-green) 0%, var(--color-lp-green-dark) 100%);
+    border: 1px solid var(--color-lp-gold-light);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-lp-gold-light);
+    font-size: 0.8rem;
+    opacity: 0.7;
+  }
+
+  .final-cta-quote {
+    font-family: var(--font-family-mincho);
+    color: var(--color-lp-gold);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.8;
+    letter-spacing: 0.1em;
+  }
+
+  /* ============================================
+     Bottom Section
+     ============================================ */
+  .bottom-section {
+    background-color: var(--color-lp-green);
+    padding: 3rem 1.5rem;
+  }
+
+  .bottom-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .bottom-title {
+    font-family: var(--font-family-mincho);
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bottom-message {
+    font-family: var(--font-family-mincho);
+    color: var(--color-lp-gold-light);
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: 0.06em;
+  }
+
+  .bottom-note {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.75rem;
+    line-height: 1.6;
+    margin-top: 0.5rem;
+  }
+
+  /* ============================================
+     Footer
+     ============================================ */
+  .lp-footer {
+    background-color: var(--color-lp-green-dark);
+    padding: 1.5rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .lp-footer p {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.75rem;
+  }
+
+  /* ============================================
+     Responsive adjustments
+     ============================================ */
+  @media (min-width: 480px) {
+    .hero-title {
+      font-size: 2.4rem;
+    }
+
+    .story-lead {
+      font-size: 1.7rem;
+    }
+
+    .final-cta-quote {
+      font-size: 1.6rem;
+    }
+  }
+</style>
