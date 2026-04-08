@@ -1,7 +1,25 @@
 @import "tailwindcss";
 
 /* ============================================
-   Base styles - LP制作用のベーススタイル
+   Custom Theme - 着物ランウェイオーディション LP
+   ============================================ */
+
+@theme {
+  --color-lp-green-dark: #122c1f;
+  --color-lp-green: #1a4a32;
+  --color-lp-green-mid: #2a6e4a;
+  --color-lp-green-light: #3a8d5c;
+  --color-lp-green-btn: #2d7a4f;
+  --color-lp-gold: #c4a55a;
+  --color-lp-gold-light: #d4c07a;
+  --color-lp-cream: #faf6ee;
+  --color-lp-cream-dark: #f0e8d8;
+  --font-family-mincho: 'Shippori Mincho B1', serif;
+  --font-family-sans: 'Noto Sans JP', sans-serif;
+}
+
+/* ============================================
+   Base styles
    ============================================ */
 
 @layer base {
@@ -11,6 +29,7 @@
 
   body {
     @apply text-gray-800 antialiased;
+    font-family: var(--font-family-sans);
   }
 
   img {
@@ -19,7 +38,7 @@
 }
 
 /* ============================================
-   Custom utilities - LP制作でよく使うユーティリティ
+   Custom utilities
    ============================================ */
 
 @utility section-padding {
@@ -35,4 +54,14 @@
   max-width: 1200px;
   margin-inline: auto;
   padding-inline: 1.5rem;
+}
+
+@utility container-narrow {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+@utility font-mincho {
+  font-family: var(--font-family-mincho);
 }
